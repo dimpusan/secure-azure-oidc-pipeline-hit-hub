@@ -1,0 +1,7 @@
+name: Dev Deploy (placeholder)
+on: workflow_dispatch
+jobs:
+  placeholder:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Dev pipeline will be added in a later milestone"
